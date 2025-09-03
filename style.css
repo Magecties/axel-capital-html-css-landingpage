@@ -1,0 +1,25 @@
+#sortback{
+    background-color: black;
+    height: 200px;
+}
+
+h2{
+    color: white;
+    font-size: 40px;
+    align-content: center;
+    padding-left: 10px;
+}
+
+h1{
+    font-size: 110px;
+    text-align: center;
+    max-width: 688; 
+    max-height: 50px;
+}
+
+table {
+  border-collapse: collapse;
+}
+td {
+  padding: 0;
+}
